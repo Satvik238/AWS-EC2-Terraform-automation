@@ -1,0 +1,5 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terra-key-ec2
+*.pem
